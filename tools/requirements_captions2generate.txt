@@ -1,4 +1,4 @@
-transformers>=5.23.0
+transformers>=5.26.0
 bitsandbytes>=0.50.2
 accelerate
 torch
